@@ -12,7 +12,6 @@ This project is a user-friendly, responsive profile page showcasing personal det
 - [Technologies Used](#technologies-used)
 - [How to Run](#how-to-run)
 - [Project Structure](#project-structure)
-- [Credits](#credits)
 
 ## Overview
 A profile page built to demonstrate proficiency in web development fundamentals. The goal was to create a modern, professional networking profile that allows users to manage their personal information and customize their viewing experience.
